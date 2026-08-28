@@ -78,4 +78,4 @@ Only members with Administrator permission can use these commands.
 
 Each backup is stored as JSON in `backups/`. Downloaded emoji assets are stored in a matching `*-assets` folder.
 
-Made with Python and discord.py.
+**Made By @jveu**
