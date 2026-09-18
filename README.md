@@ -1,6 +1,6 @@
 # Discord Server Backup Bot
 
-A Python Discord bot for creating and restoring server structure backups.
+A simple Python Discord bot for creating and restoring server structure backups.
 
 ## Features
 
